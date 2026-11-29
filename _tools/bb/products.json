@@ -19866,17 +19866,18 @@
   "s": 2,
   "vi": {
    "n": "Máy ly tâm tốc độ thấp để bàn BIOBASE BKC-TL4MII",
-   "d": "Tốc độ tối đa 4000 rpm; RCF 2250×g; dung tích 4×100 mL; hẹn giờ 1 giây–999 phút; độ ồn ≤65 dB. Hãng: BIOBASE. Xuất xứ: Trung Quốc."
+   "d": "Máy ly tâm để bàn tốc độ thấp, điều khiển bằng vi xử lý, tự động cân bằng; tách huyết thanh, huyết tương và các hạt có tỷ trọng khác nhau. Tốc độ tối đa 4000 vòng/phút, RCF 2250×g, dung lượng 4×100 mL, độ ồn ≤65 dB."
   },
   "en": {
    "n": "BIOBASE BKC-TL4MII Benchtop Low Speed Centrifuge",
-   "d": "Max speed 4000 rpm; max RCF 2250×g; capacity 4×100 mL; timer 1 s to 999 min; noise ≤65 dB. Manufacturer: BIOBASE. Origin: China."
+   "d": "Microprocessor-controlled, auto-balancing benchtop low-speed centrifuge for separating serum, plasma and particles of different densities. Max speed 4000 rpm, RCF 2250×g, capacity 4×100 mL, noise ≤65 dB."
   },
   "zh": {
    "n": "BIOBASE BKC-TL4MII 台式低速离心机",
-   "d": "最高转速4000 rpm；最大离心力2250×g；容量4×100 mL；定时1秒～999分钟；噪音≤65 dB。制造商：BIOBASE。产地：中国。"
+   "d": "微处理器控制、自动平衡的台式低速离心机，用于分离血清、血浆及不同密度颗粒。最高转速 4000 rpm，RCF 2250×g，容量 4×100 mL，噪音 ≤65 dB。"
   },
-  "src": "bbg"
+  "src": "bbg",
+  "vid": "/video/biobase-bkc-tl4mii.mp4"
  },
  {
   "i": 187,
