@@ -28,6 +28,8 @@ P = [
 ('<html lang="vi">', '<html lang="en">', '<html lang="zh-CN">'),
 ('<title>Vân Phong – Thiết bị phòng thí nghiệm BIOBASE, Drawell chính hãng tại Hà Nội</title>', '<title>Van Phong – BIOBASE and Drawell laboratory equipment distributor in Vietnam</title>', '<title>Van Phong – 越南 BIOBASE、Drawell 实验室设备经销商</title>'),
 ('content="Vân Phong cung cấp thiết bị phòng thí nghiệm, y tế BIOBASE, Drawell chính hãng: tủ an toàn sinh học, máy ly tâm, tủ sấy, nồi hấp, máy quang phổ… Tư vấn chọn cấu hình, lắp đặt, bảo hành. Hotline 08.9999.0683 / 0986.818.013."', 'content="Van Phong supplies BIOBASE and Drawell laboratory and medical equipment in Vietnam: biosafety cabinets, centrifuges, ovens, autoclaves, spectrophotometers. Configuration advice, installation and warranty. Hotline +84 899 990 683 / +84 986 818 013."', 'content="Van Phong 在越南供应 BIOBASE、Drawell 实验室与医疗设备：生物安全柜、离心机、干燥箱、灭菌器、分光光度计等，提供选型、安装与保修服务。热线 +84 899 990 683 / +84 986 818 013。"'),
+('</svg>Đăng nhập nội bộ</a>', '</svg>Staff login</a>', '</svg>员工登录</a>'),
+('title="Hồ sơ nội bộ Vân Phong"', 'title="Van Phong internal records"', 'title="Van Phong 内部档案"'),
 # language switcher
 ('<nav class="langs" aria-label="Ngôn ngữ"><a href="/" lang="vi" class="on">Tiếng Việt</a><a href="/en/" lang="en">English</a><a href="/zh/" lang="zh-CN">中文</a></nav>',
  '<nav class="langs" aria-label="Language"><a href="/" lang="vi">Tiếng Việt</a><a href="/en/" lang="en" class="on">English</a><a href="/zh/" lang="zh-CN">中文</a></nav>',
