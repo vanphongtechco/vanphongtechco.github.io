@@ -2,6 +2,26 @@
 import re, unicodedata
 # News items (Tin tức), newest first.
 N = [dict(
+  video="/video/biobase-gioi-thieu-tap-doan.mp4", img="/tin-tuc/biobase-gioi-thieu-tap-doan.jpg", vw=1280, vh=720,
+  date={"vi": "08/12/2026", "en": "8 December 2026", "zh": "2026年12月8日"},
+  tag={"vi": "BIOBASE", "en": "BIOBASE", "zh": "BIOBASE"},
+  title={"vi": "Giới thiệu Tập đoàn BIOBASE – Video thuyết minh tiếng Việt", "en": "Introducing the BIOBASE Group – video with Vietnamese voice-over", "zh": "BIOBASE 集团介绍——越南语配音视频"},
+  intro={"vi": ["Tập đoàn BIOBASE mang sứ mệnh thúc đẩy sự nghiệp cao cả vì sức khỏe và vẻ đẹp của con người. Lấy khách hàng làm trung tâm, BIOBASE cung cấp sản phẩm, giải pháp và dịch vụ hệ thống toàn diện trong các lĩnh vực thiết bị y tế, phòng thí nghiệm, kỹ thuật phòng sạch, mỹ phẩm và nhiều lĩnh vực khác.",
+                 "Công ty TNHH Kỹ thuật và Thương mại Vân Phong giới thiệu video về Tập đoàn BIOBASE, thuyết minh bằng tiếng Việt, để Quý khách hiểu rõ hơn về năng lực của hãng."],
+         "en": ["The BIOBASE Group is committed to advancing human health and beauty. With the customer at the centre, BIOBASE provides comprehensive products, solutions and system services in medical equipment, laboratories, cleanroom engineering, cosmetics and other fields.",
+                 "Van Phong Technical and Trading Company Limited presents this introduction video of the BIOBASE Group, with Vietnamese voice-over, to help customers learn more about the manufacturer."],
+         "zh": ["BIOBASE 集团以推动人类健康与美丽事业为使命，以客户为中心，在医疗器械、实验室、洁净工程、化妆品等领域提供全面的产品、解决方案和系统服务。",
+                 "Van Phong 技术贸易有限公司特此介绍 BIOBASE 集团视频（越南语配音），帮助客户进一步了解该厂商。"]},
+  items={"vi": [("Quy mô:", "25 khu công nghiệp sản xuất; sản phẩm bán tới hơn 190 quốc gia, phục vụ hàng vạn cơ sở y tế trên toàn thế giới"), ("Thiết bị y tế:", "giải pháp cho phòng xét nghiệm lâm sàng, khoa giải phẫu bệnh, nhà thuốc thông minh, trung tâm pha chế thuốc tĩnh mạch, trung tâm tiệt khuẩn, khoa sơ sinh, khoa phục hồi chức năng, khoa nội trú"), ("Phòng thí nghiệm:", "giải pháp toàn diện xây dựng phòng thí nghiệm cho y tế, nghiên cứu khoa học, công nghiệp y sinh, chăn nuôi, thực phẩm, hải quan"), ("Phòng sạch:", "hơn 20 năm kinh nghiệm, thiết kế chuẩn hóa và an toàn"), ("Mỹ phẩm:", "thương hiệu, nguyên liệu, nghiên cứu phát triển theo yêu cầu, kiểm nghiệm và sản xuất"), ("Giá trị cốt lõi:", "sản phẩm hiệu quả cao với chi phí hợp lý, hướng tới mức giá tốt nhất trên thị trường")],
+         "en": [("Scale:", "25 manufacturing parks; products sold to more than 190 countries, serving tens of thousands of medical institutions worldwide"), ("Medical equipment:", "solutions for clinical laboratories, pathology, smart pharmacies, IV admixture centres, sterilisation centres, neonatal, rehabilitation and inpatient departments"), ("Laboratories:", "complete laboratory solutions for healthcare, scientific research, biomedical industry, animal husbandry, food and customs"), ("Cleanrooms:", "over 20 years of experience, standardised and safe design"), ("Cosmetics:", "brands, raw materials, custom R&D, testing and manufacturing"), ("Core value:", "high-performance products at reasonable cost, aiming for the best price on the market")],
+         "zh": [("规模：", "25 个生产园区；产品销往 190 多个国家，服务全球数万家医疗机构"), ("医疗器械：", "为临床检验、病理科、智慧药房、静配中心、消毒供应中心、新生儿科、康复科、住院部提供解决方案"), ("实验室：", "为医疗、科研、生物医药、畜牧、食品、海关等提供实验室整体解决方案"), ("洁净工程：", "20 多年经验，设计标准化、安全"), ("化妆品：", "品牌、原料、定制研发、检测与生产"), ("核心价值：", "高性价比产品，力求市场最优价格")]},
+  bullets=True,
+  outro={"vi": "Vân Phong cung cấp thiết bị phòng thí nghiệm BIOBASE chính hãng tại Việt Nam. Mời Quý khách xem video giới thiệu kèm theo bài viết. LIÊN HỆ TƯ VẤN – NHẬN CATALOGUE – YÊU CẦU BÁO GIÁ: Ms Ngọc Trâm, 0986 818 013.",
+         "en": "Van Phong supplies genuine BIOBASE laboratory equipment in Vietnam. Watch the introduction video attached to this article. CONSULTATION – CATALOGUE – QUOTATION REQUEST: Ms Ngọc Trâm, 0986 818 013.",
+         "zh": "Van Phong 在越南供应 BIOBASE 原厂实验室设备。请观看本文附带的介绍视频。咨询、索取目录或报价：Ngọc Trâm 女士，0986 818 013。"},
+  cta={"vi": "Liên hệ tư vấn", "en": "Contact us", "zh": "联系咨询"},
+),
+dict(
   video="/video/biobase-bkc-tl4mii.mp4", img="/tin-tuc/biobase-bkc-tl4mii.jpg", vw=854, vh=480,
   date={"vi": "29/11/2026", "en": "29 November 2026", "zh": "2026年11月29日"},
   tag={"vi": "Máy ly tâm", "en": "Centrifuges", "zh": "离心机"},
