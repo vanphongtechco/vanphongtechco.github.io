@@ -27,7 +27,7 @@ T = {
             ln={'ru': '俄文', 'en': '英文', 'vi': '越南文'}, font='Noto Sans CJK SC'),
 }
 
-PAGES = {'1Pku66_Cc1dVpfXkKgOYoa-WdHbh-RQYW': [0, 6, 7, 8, 9]}   # proceedings cover + the paper only
+PAGES = {'1Pku66_Cc1dVpfXkKgOYoa-WdHbh-RQYW': [0, 6, 7, 8, 9], 'thanonline2026': [0, 10] + list(range(16, 26))}   # cover + TOC page listing the paper + pp. 211-220   # proceedings cover + the paper only
 SRCFILE = {'11cIRph9x4IdzdT6CkxoyN6vHKmVXk5aI': SRC / 'out' / 'vi_full.pdf'}  # cover + pp. 12-14 + p. 18 (continuation)
 def copy_originals():
     from pypdf import PdfReader, PdfWriter
