@@ -367,7 +367,7 @@ def main():
                 urls.append(f"{SITE}/{pre}{b}/{cs}/")
                 secs.append(f'<h2 class="h">{e(sn)} <span class="note">({len(g)})</span></h2><div class="cards">' + "".join(card(lang, prods[j], slugs[j], cats) for j in g[:8]) + f'</div><p><a href="{P}{b}/{cs}/" style="color:var(--blue);font-weight:600">{t["viewall"]} →</a></p>')
             h = PH[lang]["tram"]
-            bv = ('<video class="pv" src="/video/biobase-giai-phap-ptn.mp4" poster="/video/biobase-giai-phap-ptn.jpg" controls playsinline preload="none" style="max-width:420px;margin:6px 0 18px"></video>' if b == "biobase" else "")
+            bv = ('<video class="pv" src="/video/biobase-giai-phap-ptn.mp4" poster="/video/biobase-giai-phap-ptn.jpg" controls playsinline preload="none" style="max-width:420px;margin:6px 0 18px"></video>' if b == "biobase" else __import__("videos").drawell_block(lang))
             top = (f'<div class="brandhead"><img src="{info["logo"]}" alt="{info["key"]}"></div><p>{e(info[lang])}</p>'
                    f'<div class="adv">{t["advisor"]}: <b>{t["tram"]}</b><br><a href="tel:{h[1]}"><b>{t["call"]} {h[0]}</b></a> · Zalo {h[0]} · info@vanphongtechco.com.vn</div>'
                    f'{bv}<div class="tiles">{"".join(tiles)}</div>')
