@@ -301,6 +301,11 @@ dict(
          "zh": "请告知您正在使用的设备名称、型号或检测需求，我们将为您推荐合适的配置和耗材。"},
   cta={"vi": "Liên hệ tư vấn", "en": "Contact us", "zh": "联系咨询"},
 )]
+import json as _json, pathlib as _pl
+_bl = _pl.Path(__file__).with_name("news_bestlab.json")
+if _bl.exists():  # bài nhập từ bestlab.com.vn (chỉ tiếng Việt)
+    N = sorted(N + _json.loads(_bl.read_text(encoding="utf-8")), key=lambda n: tuple(reversed(n["date"]["vi"].split("/"))), reverse=True)
+def NL(lang): return [n for n in N if n.get("only", lang) == lang]
 H = {"vi": "Tin tức", "en": "News", "zh": "新闻"}
 PRE = {"vi": "/", "en": "/en/", "zh": "/zh/"}
 UI = {"vi": dict(all="Xem tất cả tin tức", more="Xem tiếp →", lead="Tin tức, ứng dụng thực tế và giới thiệu thiết bị của Vân Phong.", back="← Tất cả tin tức", other="Tin khác"),
@@ -345,7 +350,7 @@ def card(n, lang):
             f'<p>{summary(n, lang)}</p><span class="more">{UI[lang]["more"]}</span></div></a>')
 
 def cards(lang, items=None):
-    return '<div class="ncards">' + "".join(card(n, lang) for n in (N if items is None else items)) + "</div>"
+    return '<div class="ncards">' + "".join(card(n, lang) for n in (NL(lang) if items is None else items)) + "</div>"
 
 def article(n, lang):
     items = "".join((f"<li><b>{a}</b> – {b}</li>" if a else f"<li>{b}</li>") for a, b in n["items"][lang]) if "items" in n else ""
@@ -358,14 +363,15 @@ def article(n, lang):
     yt = (f'<div style="position:relative;padding-top:56.25%;border-radius:10px;overflow:hidden;background:#000;margin:6px 0 4px"><iframe src="https://www.youtube-nocookie.com/embed/{n["yt"]}" title="{n["ytcap"][lang]}" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen style="position:absolute;inset:0;width:100%;height:100%;border:0"></iframe></div><p style="font-size:13.5px;color:#64748b">{n["ytcap"][lang]}</p>' if n.get("yt") else "")
     lst = (f'<ul>{items}</ul>' if n.get("bullets") else f'<ol>{items}</ol>') if items else ""
     btns = "".join(f'<a class="btn" href="{h}"' + (' target="_blank" rel="noopener"' if h.endswith(".pdf") else "") + f'>{t}</a>' for t, h in n.get("links", {}).get(lang, []))
+    main = (n.get("html", {}).get(lang) or "".join(f"<p>{x}</p>" for x in n["intro"][lang])) if "html" in n else "".join(f"<p>{x}</p>" for x in n["intro"][lang])
     return (f'<article class="art"><p class="tag">{n["tag"][lang]} · {n["date"][lang]}</p><h1>{n["title"][lang]}</h1><figure>{fig}</figure>'
-            + "".join(f"<p>{x}</p>" for x in n["intro"][lang]) + lst + f'<p>{n["outro"][lang]}</p>{yt}'
+            + main + lst + f'<p>{n["outro"][lang]}</p>{yt}'
             + f'<div class="btns">{btns}<a class="btn cta" href="{PRE[lang]}#lien-he">{n["cta"][lang]}</a></div></article>')
 
 def block(lang):
     return f"""<section id="tin-tuc"><div class="wrap">
   <style>{CSS}</style>
   <div class="title"><h2>{H[lang]}</h2></div>
-  {cards(lang, N[:3]).replace('class="ncards"', 'class="ncards home"', 1)}
+  {cards(lang, NL(lang)[:3]).replace('class="ncards"', 'class="ncards home"', 1)}
   <p class="nall"><a class="btn cta" href="{PRE[lang]}tin-tuc/">{UI[lang]["all"]}</a></p>
 </div></section>""" + __import__("videos").block(lang)

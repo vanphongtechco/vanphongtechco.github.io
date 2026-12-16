@@ -400,12 +400,12 @@ def main():
         ex = f"<style>{NW.CSS}</style>"; P = "/" + pre
         (base / "index.html").write_text(listing(lang, NW.H[lang], NW.UI[lang]["lead"], "tin-tuc/", [e(NW.H[lang])], '<section class="blk">' + NW.cards(lang) + "</section>").replace("</head>", ex + "</head>", 1), encoding="utf-8")
         urls.append(f"{SITE}/{pre}tin-tuc/")
-        for nw in NW.N:
+        for nw in NW.NL(lang):
             s = NW.slug(nw); d = base / s; d.mkdir(parents=True, exist_ok=True)
             img = nw["img"] if nw["img"].startswith("http") else SITE + nw["img"]
             meta = f'<meta property="og:type" content="article"><meta property="og:image" content="{e(img)}">' + ex
             meta += f'<script src="/assets/doc-bai.js?v={_TTSV}" defer></script>'
-            others = [m for m in NW.N if m is not nw][:3]
+            others = [m for m in NW.NL(lang) if m is not nw][:3]
             qp, qs = None, ""
             for _t, _h in nw.get("links", {}).get(lang, []):
                 _m = re.search(r"/san-pham/([^/]+)/", _h)
