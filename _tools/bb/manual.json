@@ -5444,5 +5444,95 @@
     ]
    ]
   }
+ },
+ "bbg:402": {
+  "yt": {
+   "id": "c9SHVomrARE",
+   "cap": {
+    "vi": "Video: Tủ an toàn sinh học BIOBASE Class II A2 BSC-4FA2-HA",
+    "en": "Video: BIOBASE Class II A2 biosafety cabinet BSC-4FA2-HA",
+    "zh": "Video: BIOBASE II级A2型生物安全柜 BSC-4FA2-HA"
+   }
+  }
+ },
+ "bbg:1367": {
+  "yt": {
+   "id": "4Xn6Z3o576c",
+   "cap": {
+    "vi": "Video: Máy huyết học thú y BIOBASE BH-HA610VET",
+    "en": "Video: BIOBASE BH-HA610VET veterinary hematology analyzer",
+    "zh": "Video: BIOBASE BH-HA610VET 兽用血液分析仪"
+   }
+  }
+ },
+ "bbg:1338": {
+  "yt": {
+   "id": "35YiayQ0KL4",
+   "cap": {
+    "vi": "Video: Bàn làm lạnh mô BIOBASE BK-CPII",
+    "en": "Video: BIOBASE BK-CPII tissue cooling plate",
+    "zh": "Video: BIOBASE BK-CPII 组织冷台"
+   }
+  }
+ },
+ "bbg:1084": {
+  "yt": {
+   "id": "wlm903SafSw",
+   "cap": {
+    "vi": "Video: Bếp điện gia nhiệt BIOBASE HP3040",
+    "en": "Video: BIOBASE HP3040 electric hot plate",
+    "zh": "Video: BIOBASE HP3040 电热板"
+   }
+  }
+ },
+ "bbg:625": {
+  "yt": {
+   "id": "2e5H06zaW0Q",
+   "cap": {
+    "vi": "Video: Máy rót paraffin BIOBASE BK-RLY",
+    "en": "Video: BIOBASE BK-RLY paraffin dispenser",
+    "zh": "Video: BIOBASE BK-RLY 石蜡分配器"
+   }
+  }
+ },
+ "bbg:1096": {
+  "yt": {
+   "id": "ixEGCGWKT9Y",
+   "cap": {
+    "vi": "Video: Máy đọc ELISA BIOBASE BK-EL10E",
+    "en": "Video: BIOBASE BK-EL10E ELISA microplate reader",
+    "zh": "Video: BIOBASE BK-EL10E 酶标仪"
+   }
+  }
+ },
+ "bbg:56": {
+  "yt": {
+   "id": "wjj1n4HNTMA",
+   "cap": {
+    "vi": "Video: Tủ lạnh phòng thí nghiệm BIOBASE BPR-5V118 (118 lít)",
+    "en": "Video: BIOBASE BPR-5V118 laboratory refrigerator (118 L)",
+    "zh": "Video: BIOBASE BPR-5V118 实验室冷藏箱（118 升）"
+   }
+  }
+ },
+ "bbg:1370": {
+  "yt": {
+   "id": "ECK03irdSkg",
+   "cap": {
+    "vi": "Video: Nồi hấp tiệt trùng đứng BIOBASE BKQ-B50J",
+    "en": "Video: BIOBASE BKQ-B50J vertical autoclave",
+    "zh": "Video: BIOBASE BKQ-B50J 立式高压灭菌器"
+   }
+  }
+ },
+ "bbg:774": {
+  "yt": {
+   "id": "z2wpAA-iDfM",
+   "cap": {
+    "vi": "Video: Tủ âm sâu −86 °C BIOBASE BDF-86V418T (418 lít)",
+    "en": "Video: BIOBASE BDF-86V418T −86 °C ultra-low freezer (418 L)",
+    "zh": "Video: BIOBASE BDF-86V418T −86 °C 超低温冰箱（418 升）"
+   }
+  }
  }
 }

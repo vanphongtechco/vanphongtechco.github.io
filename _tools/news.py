@@ -344,4 +344,4 @@ def block(lang):
   <div class="title"><h2>{H[lang]}</h2></div>
   {cards(lang, N[:3]).replace('class="ncards"', 'class="ncards home"', 1)}
   <p class="nall"><a class="btn cta" href="{PRE[lang]}tin-tuc/">{UI[lang]["all"]}</a></p>
-</div></section>"""
+</div></section>""" + __import__("videos").block(lang)
